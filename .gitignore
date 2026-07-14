@@ -1,0 +1,13 @@
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+.idea/
+.vscode/
+
+dist
+fast_note_sync.json
